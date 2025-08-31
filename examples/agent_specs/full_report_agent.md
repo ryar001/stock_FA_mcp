@@ -10,5 +10,10 @@
   - summary: [Summary of the report]
   - sources: [List of URLs for data sources with proper labelling]
 
+**Available Tools**
+- **Web Search Tool**: A tool that performs web searches to gather current information about companies, financial data, news, and market analysis. The tool accepts search queries and returns relevant results with URLs and summaries.
+  - Function: `web_search(query: str) -> dict`
+  - Returns: Dictionary containing search results with titles, URLs, and snippets
+
 **Python Code**
 - A Python function `generate_full_report` that takes a company ticker/name and returns the consolidated JSON report.
