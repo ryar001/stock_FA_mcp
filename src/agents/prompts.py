@@ -34,6 +34,9 @@ When asked to perform a DCF valuation for a company, follow these steps:
    - Analyst growth projections and consensus estimates
    - Industry growth trends and competitive positioning
    - Historical revenue and earnings growth patterns
+   - Youtube channels for projections and dcf input guides:
+    - https://www.youtube.com/@jeremylefebvremakesmoney7934
+    - https://www.youtube.com/@AdamKhoo
    IMPORTANT: Track ALL web sources you access (URLs, titles, dates) for the sources field
 
 2. Research the company's historical growth patterns to understand past performance

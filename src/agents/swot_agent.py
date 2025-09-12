@@ -3,7 +3,7 @@ SWOT Analysis Agent
 """
 import logging
 from typing import List, Dict, Any
-from pydantic_ai import Agent, WebSearchTool, RunContext
+from pydantic_ai import Agent, RunContext
 from pydantic import ValidationError
 
 from src.models.swot import SWOTAnalysis
@@ -38,7 +38,8 @@ swot_agent = Agent(
        - Threats: External negative factors (at least 3-5 specific points)
     
     Be specific, data-driven, and cite actual findings from your research.""",
-    builtin_tools=[WebSearchTool()]
+    # WebSearchTool not available in current pydantic_ai version
+    # Will use custom web search implementation instead
 )
 
 

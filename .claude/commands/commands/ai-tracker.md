@@ -5,14 +5,17 @@
 This utility monitors, summarizes, and documents changes in a software project. It analyzes file modifications and appends a categorized summary to `UPDATES.md` at the project root. Then it will also do a commit with relevant message.
 
 ## Workflow
-
 1.  Stage changes using `git add -A`.
 2.  The tool uses `git diff` to find staged changes.
     - Then use the result of `git diff` for summarization and categorization.
     - The summary is appended to `UPDATES.md`.
     - the latest update is always at the top of the file.
     - The commit message generate the summary based on the `UPDATES.md`.
+        - git commit it with the commit message.
+        - try to avoide using Command substition using $(), <(), or >() in the commit message to prevent errors like, Error executing tool run_shell_command: Command substitution using $(), <(), or >() is not allowed for security reasons
     - ignore spaces, newlines, and other whitespace changes or non-code changes when generating the summary.
+    - if the UPDATES.md is newly created or modified, add it to git too
+    
 
 ## Usage
 

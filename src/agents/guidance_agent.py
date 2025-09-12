@@ -4,7 +4,7 @@ Past Guidance Analysis Agent
 import logging
 from typing import List, Dict, Any
 from datetime import datetime
-from pydantic_ai import Agent, WebSearchTool, RunContext
+from pydantic_ai import Agent, RunContext
 
 from src.models.guidance import PastGuidanceAnalysis, GuidanceEntry
 from src.models.base import StockRequest, AnalysisSource
@@ -37,7 +37,8 @@ guidance_agent = Agent(
        - Key highlights from management commentary
     
     Return a structured analysis with chronological entries for each quarter.""",
-    builtin_tools=[WebSearchTool()]
+    # WebSearchTool not available in current pydantic_ai version
+    # Will use custom web search implementation instead
 )
 
 
